@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutriSalads - Tıklanabilir Salata Tarifleri</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-leaf"></i>
+                    EnfesYemeklerim
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#">Ana Sayfa</a></li>
+                        <li><a href="#">Tarifler</a></li>
+                        <li><a href="#">Malzemeler</a></li>
+                        <li><a href="#">Hakkımızda</a></li>
+                        <li><a href="#">İletişim</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Vücudunuzu Lezzetli ve Besleyici Yemeklerle Güçlendirin</h1>
+            <p>Günlük besin ihtiyacınızı karşılayacak lezzetli ve sağlıklı yemek tarifleri</p>
+            <a href="#" class="btn">Tarifleri Keşfet</a>
+        </div>
+    </section>
+
+    <!-- Fund Section -->
+    <section class="fund-section">
+        <div class="container">
+            <div class="fund-content">
+                <h2>Vücudunuzu Lezzetli ve Besleyici Yemeklerle Güçlendirin</h2>
+                <p>Erken sorgulama asla son gün olmadı. Yemeklerimiz taze, pozitif ve taze malzemelerle dolu, sizi gün
+                    boyu enerjik tutmak için.</p>
+                <p>Besin dolu, lezzetli yemeklerin ve taze malzemelerin tadını çıkarın. İçeriklerinizi temizleyin ama
+                    bu çok hızlı.</p>
+            </div>
+        </div>
+    </section>
+    <!-- Recipes Section -->
+    <section class="recipes">
+        <div class="container">
+            <h2 class="section-title">Popüler Tarifler</h2>
+            <div class="recipe-grid">
+                <div class="recipe-card" onclick="openModal('modal1')">
+                    <div class="recipe-img">
+                        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80"
+                            alt="Akdeniz Salatası">
+                    </div>
+                    <div class="recipe-info">
+                        <h3>Akdeniz Salatası</h3>
+                        <p>Taze yeşillikler, zeytin, peynir ve özel sos ile hazırlanan nefis bir salata.</p>
+                        <div class="recipe-meta">
+                            <span><i class="fas fa-clock"></i> 15 dk</span>
+                            <span><i class="fas fa-user"></i> 4 kişilik</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recipe-card" onclick="openModal('modal2')">
+                    <div class="recipe-img">
+                        <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1084&q=80"
+                            alt="Quinoa Salatası">
+                    </div>
+                    <div class="recipe-info">
+                        <h3>Quinoa Salatası</h3>
+                        <p>Protein deposu quinoa ile hazırlanan besleyici ve doyurucu bir salata.</p>
+                        <div class="recipe-meta">
+                            <span><i class="fas fa-clock"></i> 25 dk</span>
+                            <span><i class="fas fa-user"></i> 2 kişilik</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recipe-card" onclick="openModal('modal3')">
+                    <div class="recipe-img">
+                        <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1172&q=80"
+                            alt="Meyveli Tavuk Salatası">
+                    </div>
+                    <div class="recipe-info">
+                        <h3>Meyveli Tavuk Salatası</h3>
+                        <p>Tavuk, mevsim meyveleri ve yeşilliklerin mükemmel uyumu.</p>
+                        <div class="recipe-meta">
+                            <span><i class="fas fa-clock"></i> 20 dk</span>
+                            <span><i class="fas fa-user"></i> 3 kişilik</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recipe-card" onclick="openModal('modal4')">
+                    <div class="recipe-img">
+                        <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80"
+                            alt="Mantarlı Risotto">
+                    </div>
+                    <div class="recipe-info">
+                        <h3>Mantarlı Risotto</h3>
+                        <p>Kremamsı risotto, taze mantarlarla lezzetlendirilmiş.</p>
+                        <div class="recipe-meta">
+                            <span><i class="fas fa-clock"></i> 40 dk</span>
+                            <span><i class="fas fa-user"></i> 2 kişilik</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recipe-card" onclick="openModal('modal5')">
+                    <div class="recipe-img">
+                        <img src="/img/balıktacos.jpeg" alt="Balık Tacos">
+                    </div>
+                    <div class="recipe-info">
+                        <h3>Balık Tacos</h3>
+                        <p>Izgara balık, taze sebzeler ve özel sosla dolu tortilla.</p>
+                        <div class="recipe-meta">
+                            <span><i class="fas fa-clock"></i> 25 dk</span>
+                            <span><i class="fas fa-user"></i> 4 kişilik</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recipe-card" onclick="openModal('modal6')">
+                    <div class="recipe-img">
+                        <img src="/img/ızgarasebzesis.jpeg" alt="Izgara Sebze Şiş">
+                    </div>
+                    <div class="recipe-info">
+                        <h3>Izgara Sebze Şiş</h3>
+                        <p>Renkli sebzeler şişe geçirilip közde pişirilmiş.</p>
+                        <div class="recipe-meta">
+                            <span><i class="fas fa-clock"></i> 15 dk</span>
+                            <span><i class="fas fa-user"></i> 3 kişilik</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recipe-card" onclick="openModal('modal7')">
+                    <div class="recipe-img">
+                        <img src="/img/izgarakofte.jpeg" alt="Izgara Köfte">
+                    </div>
+                    <div class="recipe-info">
+                        <h3>Izgara Köfte</h3>
+                        <p>Baharatlarla yoğrulmuş dana kıymasından yapılan nefis köfteler.</p>
+                        <div class="recipe-meta">
+                            <span><i class="fas fa-clock"></i> 35 dk</span>
+                            <span><i class="fas fa-user"></i> 4 kişilik</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recipe-card" onclick="openModal('modal8')">
+                    <div class="recipe-img">
+                        <img src="/img/zeytinyaglienginar.jpeg" alt="Zeytinyağlı Enginar">
+                    </div>
+                    <div class="recipe-info">
+                        <h3>Zeytinyağlı Enginar</h3>
+                        <p>Havuç, patates ve bezelye ile pişirilmiş hafif bir enginar yemeği.</p>
+                        <div class="recipe-meta">
+                            <span><i class="fas fa-clock"></i> 40 dk</span>
+                            <span><i class="fas fa-user"></i> 3 kişilik</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recipe-card" onclick="openModal('modal9')">
+                    <div class="recipe-img">
+                        <img src="/img/sebzeliomlet.jpeg" alt="Sebzeli Omlet">
+                    </div>
+                    <div class="recipe-info">
+                        <h3>Sebzeli Omlet</h3>
+                        <p>Biber, domates ve mantar ile zenginleştirilmiş kahvaltılık omlet.</p>
+                        <div class="recipe-meta">
+                            <span><i class="fas fa-clock"></i> 15 dk</span>
+                            <span><i class="fas fa-user"></i> 2 kişilik</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recipe-card" onclick="openModal('modal10')">
+                    <div class="recipe-img">
+                        <img src="/img/mercimekcorbası.jpeg" alt="Mercimek Çorbası">
+                    </div>
+                    <div class="recipe-info">
+                        <h3>Mercimek Çorbası</h3>
+                        <p>Kırmızı mercimekten yapılan geleneksel Türk çorbası.</p>
+                        <div class="recipe-meta">
+                            <span><i class="fas fa-clock"></i> 25 dk</span>
+                            <span><i class="fas fa-user"></i> 4 kişilik</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Windows -->
+    <div id="modal1" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('modal1')">&times;</span>
+            <div class="modal-header">
+                <h2>Akdeniz Salatası</h2>
+            </div>
+            <div class="modal-image">
+                <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80"
+                    alt="Akdeniz Salatası">
+            </div>
+            <div class="modal-details">
+                <div class="detail-item">
+                    <i class="fas fa-clock"></i>
+                    <h4>Hazırlık Süresi</h4>
+                    <p>15 dakika</p>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-user"></i>
+                    <h4>Kaç Kişilik</h4>
+                    <p>4 kişi</p>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-fire"></i>
+                    <h4>Kalori</h4>
+                    <p>250 kcal</p>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-seedling"></i>
+                    <h4>Zorluk</h4>
+                    <p>Kolay</p>
+                </div>
+            </div>
+            <div class="ingredients">
+                <h3>Malzemeler</h3>
+                <ul>
+                    <li>2 adet orta boy domates</li>
+                    <li>1 adet salatalık</li>
+                    <li>1 adet kırmızı soğan</li>
+                    <li>1 su bardağı zeytin</li>
+                    <li>200 gr beyaz peynir</li>
+                    <li>Yarım demek maydanoz</li>
+                    <li>2 yemek kaşığı zeytinyağı</li>
+                    <li>1 yemek kaşığı limon suyu</li>
+                    <li>Tuz, karabiber, kekik</li>
+                </ul>
+            </div>
+            <div class="instructions">
+                <h3>Hazırlanışı</h3>
+                <ol>
+                    <li>Domates ve salatalığı küp küp doğrayın.</li>
+                    <li>Kırmızı soğanı ince ince yemeklik doğrayın.</li>
+                    <li>Beyaz peyniri küp şeklinde doğrayın.</li>
+                    <li>Tüm malzemeleri geniş bir kasede karıştırın.</li>
+                    <li>Zeytinyağı, limon suyu ve baharatları ekleyip iyice karıştırın.</li>
+                    <li>Servis etmeden önce buzdolabında 10 dakika bekletin.</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal2" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('modal2')">&times;</span>
+            <div class="modal-header">
+                <h2>Quinoa Salatası</h2>
+            </div>
+            <div class="modal-image">
+                <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1084&q=80"
+                    alt="Quinoa Salatası">
+            </div>
+            <div class="modal-details">
+                <div class="detail-item">
+                    <i class="fas fa-clock"></i>
+                    <h4>Hazırlık Süresi</h4>
+                    <p>25 dakika</p>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-user"></i>
+                    <h4>Kaç Kişilik</h4>
+                    <p>2 kişi</p>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-fire"></i>
+                    <h4>Kalori</h4>
+                    <p>320 kcal</p>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-seedling"></i>
+                    <h4>Zorluk</h4>
+                    <p>Orta</p>
+                </div>
+            </div>
+            <div class="ingredients">
+                <h3>Malzemeler</h3>
+                <ul>
+                    <li>1 su bardağı quinoa</li>
+                    <li>2 su bardağı su</li>
+                    <li>1 adet avokado</li>
+                    <li>Yarım demet taze nane</li>
+                    <li>10 adet kiraz domates</li>
+                    <li>Yarım su bardağı nar tanesi</li>
+                    <li>2 yemek kaşığı zeytinyağı</li>
+                    <li>1 yemek kaşığı limon suyu</li>
+                    <li>Tuz, karabiber</li>
+                </ul>
+            </div>
+            <div class="instructions">
+                <h3>Hazırlanışı</h3>
+                <ol>
+                    <li>Quinoayı yıkayıp süzün, 2 su bardağı su ile tencereye alın ve kaynatın.</li>
+                    <li>Kısık ateşte 15-20 dakika pişirip soğumaya bırakın.</li>
+                    <li>Avokadoyu küp küp doğrayın, kiraz domatesleri ikiye bölün.</li>
+                    <li>Soğuyan quinoaya tüm malzemeleri ekleyip karıştırın.</li>
+                    <li>Zeytinyağı, limon suyu ve baharatları ekleyip servis yapın.</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal3" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('modal3')">&times;</span>
+            <div class="modal-header">
+                <h2>Meyveli Tavuk Salatası</h2>
+            </div>
+            <div class="modal-image">
+                <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1172&q=80"
+                    alt="Meyveli Tavuk Salatası">
+            </div>
+            <div class="modal-details">
+                <div class="detail-item">
+                    <i class="fas fa-clock"></i>
+                    <h4>Hazırlık Süresi</h4>
+                    <p>20 dakika</p>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-user"></i>
+                    <h4>Kaç Kişilik</h4>
+                    <p>3 kişi</p>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-fire"></i>
+                    <h4>Kalori</h4>
+                    <p>280 kcal</p>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-seedling"></i>
+                    <h4>Zorluk</h4>
+                    <p>Orta</p>
+                </div>
+            </div>
+            <div class="ingredients">
+                <h3>Malzemeler</h3>
+                <ul>
+                    <li>300 gr haşlanmış tavuk göğüs</li>
+                    <li>1 adet elma</li>
+                    <li>1 adet portakal</li>
+                    <li>Yarım nar</li>
+                    <li>4 yapak marul</li>
+                    <li>10 adet ceviz içi</li>
+                    <li>3 yemek kaşığı yoğurt</li>
+                    <li>1 yemek kaşığı mayonez</li>
+                    <li>Tuz, karabiber</li>
+                </ul>
+            </div>
+            <div class="instructions">
+                <h3>Hazırlanışı</h3>
+                <ol>
+                    <li>Haşlanmış tavuk göğsü küp şeklinde doğrayın.</li>
+                    <li>Elmayı dilimleyip, portakalı parçalara ayırın.</li>
+                    <li>Marulu iri parçalar halinde doğrayın.</li>
+                    <li>Geniş bir kasede tüm malzemeleri karıştırın.</li>
+                    <li>Yoğurt ve mayonezi sos için karıştırın.</li>
+                    <li>Sosu salataya ekleyip harmanlayın.</li>
+                    <li>Üzerine nar taneleri ve ceviz serperek servis yapın.</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal4" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('modal4')">&times;</span>
+            <div class="modal-header">
+                <h2>Mantarlı Risotto</h2>
+            </div>
+            <div class="modal-image">
+                <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80"
+                    alt="Mantarlı Risotto">
+            </div>
+            <div class="modal-details">
+                <div class="detail-item">
+                    <i class="fas fa-clock"></i>
+                    <h4>Hazırlık Süresi</h4>
+                    <p>40 dakika</p>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-user"></i>
+                    <h4>Kaç Kişilik</h4>
+                    <p>2 kişi</p>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-fire"></i>
+                    <h4>Kalori</h4>
+                    <p>350 kcal</p>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-seedling"></i>
+                    <h4>Zorluk</h4>
+                    <p>Orta</p>
+                </div>
+            </div>
+            <div class="ingredients">
+                <h3>Malzemeler</h3>
+                <ul>
+                    <li>2 su bardağı risotto pirinci</li>
+                    <li>1 litre et veya sebze suyu</li>
+                    <li>300 gr taze mantar</li>
+                    <li>1 adet soğan</li>
+                    <li>3 diş sarımsak</li>
+                    <li>1/2 su bardağı beyaz şarap</li>
+                    <li>1/2 su bardağı rendelenmiş parmesan peyniri</li>
+                    <li>3 yemek kaşığı zeytinyağı</li>
+                    <li>2 yemek kaşığı tereyağı</li>
+                    <li>Tuz, karabiber</li>
+                </ul>
+            </div>
+            <div class="instructions">
+                <h3>Hazırlanışı</h3>
+                <ol>
+                    <li>Soğanı ince ince doğrayın, sarımsakları ezin.</li>
+                    <li>Mantarları ince dilimler halinde kesin.</li>
+                    <li>Zeytinyağını bir tencereye alın, soğan ve sarımsağı yumuşayana kadar soteleyin.</li>
+                    <li>Mantarları ekleyip 5 dakika daha soteleyin.</li>
+                    <li>Risotto pirincini ekleyip 2-3 dakika karıştırarak kavurun.</li>
+                    <li>Beyaz şarabı ekleyip buharlaşana kadar pişirin.</li>
+                    <li>Et suyunu yavaş yavaş ekleyerek, her eklemede suyunu çekene kadar karıştırarak pişirin.</li>
+                    <li>Pirinçler yumuşayınca tereyağı ve parmesan peyniri ekleyip karıştırın.</li>
+                    <li>Tuz ve karabiberle tatlandırıp sıcak servis yapın.</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal5" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('modal5')">&times;</span>
+            <div class="modal-header">
+                <h2>Balık Tacos</h2>
+            </div>
+            <div class="modal-image">
+                <img src="/img/balıktacos.jpeg" alt="Balık Tacos">
+            </div>
+            <div class="modal-details">
+                <div class="detail-item">
+                    <i class="fas fa-clock"></i>
+                    <h4>Hazırlık Süresi</h4>
+                    <p>25 dakika</p>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-user"></i>
+                    <h4>Kaç Kişilik</h4>
+                    <p>4 kişi</p>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-fire"></i>
+                    <h4>Kalori</h4>
+                    <p>380 kcal</p>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-seedling"></i>
+                    <h4>Zorluk</h4>
+                    <p>Orta</p>
+                </div>
+            </div>
+            <div class="ingredients">
+                <h3>Malzemeler</h3>
+                <ul>
+                    <li>500 gr beyaz balık fileto (mezgit veya levrek)</li>
+                    <li>8 adet mısır tortilla</li>
+                    <li>1 su bardağı lahana (ince kıyılmış)</li>
+                    <li>1 adet avokado</li>
+                    <li>1 adet lime</li>
+                    <li>1/2 su bardağı yoğurt</li>
+                    <li>2 yemek kaşığı zeytinyağı</li>
+                    <li>1 tatlı kaşığı kimyon</li>
+                    <li>1 tatlı kaşığı paprika</li>
+                    <li>Tuz, karabiber</li>
+                    <li>Taze kişniş (servis için)</li>
+                </ul>
+            </div>
+            <div class="instructions">
+                <h3>Hazırlanışı</h3>
+                <ol>
+                    <li>Balık filetolarını küp şeklinde doğrayın.</li>
+                    <li>Zeytinyağı, kimyon, paprika, tuz ve karabiberi karıştırıp balıkları marine edin.</li>
+                    <li>Marine olmuş balıkları ızgara tavasında veya fırında pişirin.</li>
+                    <li>Avokadoyu ezip lime suyu ile karıştırarak guacamole yapın.</li>
+                    <li>Yoğurda biraz lime suyu ve tuz ekleyerek sos hazırlayın.</li>
+                    <li>Tortillaları ısıtın.</li>
+                    <li>Isıtılmış tortillalara önce lahana, sonra pişmiş balık, guacamole ve yoğurt sos ekleyin.</li>
+                    <li>Üzerine taze kişniş serperek servis yapın.</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal6" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('modal6')">&times;</span>
+            <div class="modal-header">
+                <h2>Izgara Sebze Şiş</h2>
+            </div>
+            <div class="modal-image">
+                <img src="/img/ızgarasebzesis.jpeg" alt="Izgara Sebze Şiş">
+            </div>
+            <div class="modal-details">
+                <div class="detail-item">
+                    <i class="fas fa-clock"></i>
+                    <h4>Hazırlık Süresi</h4>
+                    <p>15 dakika</p>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-user"></i>
+                    <h4>Kaç Kişilik</h4>
+                    <p>3 kişi</p>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-fire"></i>
+                    <h4>Kalori</h4>
+                    <p>220 kcal</p>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-seedling"></i>
+                    <h4>Zorluk</h4>
+                    <p>Kolay</p>
+                </div>
+            </div>
+            <div class="ingredients">
+                <h3>Malzemeler</h3>
+                <ul>
+                    <li>2 adet kabak</li>
+                    <li>1 adet kırmızı biber</li>
+                    <li>1 adet sarı biber</li>
+                    <li>1 adet kırmızı soğan</li>
+                    <li>10-12 adet mantar</li>
+                    <li>10-12 adet kiraz domates</li>
+                    <li>3 yemek kaşığı zeytinyağı</li>
+                    <li>2 diş sarımsak (dövülmüş)</li>
+                    <li>1 tatlı kaşığı kekik</li>
+                    <li>1 tatlı kaşığı biberiye</li>
+                    <li>Tuz, karabiber</li>
+                </ul>
+            </div>
+            <div class="instructions">
+                <h3>Hazırlanışı</h3>
+                <ol>
+                    <li>Sebzeleri yaklaşık aynı büyüklükte parçalar halinde doğrayın.</li>
+                    <li>Zeytinyağı, dövülmüş sarımsak, kekik, biberiye, tuz ve karabiberi karıştırarak marine sosu
+                        hazırlayın.</li>
+                    <li>Doğranmış sebzeleri marine sosuna ekleyip iyice karıştırın.</li>
+                    <li>Marine olmuş sebzeleri şişlere geçirin.</li>
+                    <li>Izgarayı orta ateşte ısıtın.</li>
+                    <li>Sebze şişlerini her tarafı nar gibi kızarana kadar ızgarada pişirin.</li>
+                    <li>Sıcak olarak servis yapın.</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal7" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('modal7')">&times;</span>
+            <div class="modal-header">
+                <h2>Izgara Köfte</h2>
+            </div>
+            <div class="modal-image">
+                <img src="/img/izgarakofte.jpeg" alt="Izgara Köfte">
+            </div>
+            <div class="modal-details">
+                <div class="detail-item">
+                    <i class="fas fa-clock"></i>
+                    <h4>Hazırlık Süresi</h4>
+                    <p>35 dakika</p>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-user"></i>
+                    <h4>Kaç Kişilik</h4>
+                    <p>4 kişi</p>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-fire"></i>
+                    <h4>Kalori</h4>
+                    <p>420 kcal</p>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-seedling"></i>
+                    <h4>Zorluk</h4>
+                    <p>Orta</p>
+                </div>
+            </div>
+            <div class="ingredients">
+                <h3>Malzemeler</h3>
+                <ul>
+                    <li>500 gr dana kıyma</li>
+                    <li>1 adet orta boy soğan (rendelenmiş)</li>
+                    <li>2 diş sarımsak (dövülmüş)</li>
+                    <li>1 yumurta</li>
+                    <li>2 dilim bayat ekmek içi</li>
+                    <li>1 tatlı kaşığı kimyon</li>
+                    <li>1 tatlı kaşığı karabiber</li>
+                    <li>1 tatlı kaşığı tuz</li>
+                    <li>Yarım demet maydanoz (ince kıyılmış)</li>
+                    <li>1 tatlı kaşığı pul biber (isteğe bağlı)</li>
+                </ul>
+            </div>
+            <div class="instructions">
+                <h3>Hazırlanışı</h3>
+                <ol>
+                    <li>Bayat ekmek içini az bir su ile ıslatıp sıkın.</li>
+                    <li>Kıyma, rendelenmiş soğan, dövülmüş sarımsak, yumurta, ekmek içi ve baharatları geniş bir kasede
+                        karıştırın.</li>
+                    <li>İnce kıyılmış maydanozu ekleyip yoğurun.</li>
+                    <li>Hazırladığınız köfte harcını buzdolabında 15-20 dakika dinlendirin.</li>
+                    <li>Dinlenmiş harçtan ceviz büyüklüğünde parçalar alıp elinizle şekil vererek köfteleri hazırlayın.
+                    </li>
+                    <li>Izgarayı orta ateşte ısıtın.</li>
+                    <li>Köfteleri ızgaraya yerleştirip her iki tarafını da güzelce pişirin.</li>
+                    <li>Sıcak olarak pilav veya salata ile servis yapın.</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal8" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('modal8')">&times;</span>
+            <div class="modal-header">
+                <h2>Zeytinyağlı Enginar</h2>
+            </div>
+            <div class="modal-image">
+                <img src="/img/zeytinyaglienginar.jpeg" alt="Zeytinyağlı Enginar">
+            </div>
+            <div class="modal-details">
+                <div class="detail-item">
+                    <i class="fas fa-clock"></i>
+                    <h4>Hazırlık Süresi</h4>
+                    <p>40 dakika</p>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-user"></i>
+                    <h4>Kaç Kişilik</h4>
+                    <p>3 kişi</p>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-fire"></i>
+                    <h4>Kalori</h4>
+                    <p>250 kcal</p>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-seedling"></i>
+                    <h4>Zorluk</h4>
+                    <p>Kolay</p>
+                </div>
+            </div>
+            <div class="ingredients">
+                <h3>Malzemeler</h3>
+                <ul>
+                    <li>4 adet enginar</li>
+                    <li>2 adet orta boy patates</li>
+                    <li>1 adet havuç</li>
+                    <li>1 adet soğan</li>
+                    <li>1/2 su bardağı bezelye (taze veya dondurulmuş)</li>
+                    <li>1/2 su bardağı zeytinyağı</li>
+                    <li>1 limonun suyu</li>
+                    <li>1 tatlı kaşığı şeker</li>
+                    <li>Tuz</li>
+                    <li>1 su bardağı su</li>
+                    <li>Yarım demet dereotu</li>
+                </ul>
+            </div>
+            <div class="instructions">
+                <h3>Hazırlanışı</h3>
+                <ol>
+                    <li>Enginarların dış yapraklarını temizleyip saplarını kesin ve limonlu suda bekletin.</li>
+                    <li>Patates ve havucu küp küp doğrayın.</li>
+                    <li>Soğanı yemeklik doğrayın.</li>
+                    <li>Tencereye zeytinyağını alıp soğanları hafif pembeleşene kadar kavurun.</li>
+                    <li>Patates ve havucu ekleyip 2-3 dakika daha kavurun.</li>
+                    <li>Enginarları, bezelyeyi, limon suyunu, şekeri ve tuzu ekleyin.</li>
+                    <li>Üzerine suyu ilave edip kapağını kapatın.</li>
+                    <li>Kısık ateşte sebzeler yumuşayana kadar pişirin.</li>
+                    <li>Oda sıcaklığına geldikten sonra buzdolabında soğutun.</li>
+                    <li>Servis yapmadan önce üzerine ince kıyılmış dereotu serpin.</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal9" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('modal9')">&times;</span>
+            <div class="modal-header">
+                <h2>Sebzeli Omlet</h2>
+            </div>
+            <div class="modal-image">
+                <img src="/img/sebzeliomlet.jpeg" alt="Sebzeli Omlet">
+            </div>
+            <div class="modal-details">
+                <div class="detail-item">
+                    <i class="fas fa-clock"></i>
+                    <h4>Hazırlık Süresi</h4>
+                    <p>15 dakika</p>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-user"></i>
+                    <h4>Kaç Kişilik</h4>
+                    <p>2 kişi</p>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-fire"></i>
+                    <h4>Kalori</h4>
+                    <p>220 kcal</p>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-seedling"></i>
+                    <h4>Zorluk</h4>
+                    <p>Kolay</p>
+                </div>
+            </div>
+            <div class="ingredients">
+                <h3>Malzemeler</h3>
+                <ul>
+                    <li>4 adet yumurta</li>
+                    <li>1 adet küçük kabak</li>
+                    <li>1 adet küçük kırmızı biber</li>
+                    <li>4-5 adet mantar</li>
+                    <li>1/4 su bardağı rendelenmiş kaşar peyniri</li>
+                    <li>2 yemek kaşığı sıvı yağ</li>
+                    <li>1 tutam maydanoz</li>
+                    <li>Tuz, karabiber</li>
+                    <li>1 tutam kırmızı pul biber (isteğe bağlı)</li>
+                </ul>
+            </div>
+            <div class="instructions">
+                <h3>Hazırlanışı</h3>
+                <ol>
+                    <li>Sebzeleri küçük küpler halinde doğrayın.</li>
+                    <li>Tavayı ısıtın ve sıvı yağı ekleyin.</li>
+                    <li>Doğranmış sebzeleri tavaya alıp yumuşayana kadar soteleyin.</li>
+                    <li>Bir kasede yumurtaları çırpın, tuz ve karabiber ekleyin.</li>
+                    <li>Yumurtaları tavaya dökün, üzerine rendelenmiş kaşar peyniri serpin.</li>
+                    <li>Ocağın ateşini kısık seviyeye getirip tavaya kapak kapatın.</li>
+                    <li>Omlet pişene kadar 5-7 dakika bekleyin.</li>
+                    <li>Servis tabağına alıp ince kıyılmış maydanoz serperek sıcak servis yapın.</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal10" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('modal10')">&times;</span>
+            <div class="modal-header">
+                <h2>Mercimek Çorbası</h2>
+            </div>
+            <div class="modal-image">
+                <img src="/img/mercimekcorbası.jpeg" alt="Mercimek Çorbası">
+            </div>
+            <div class="modal-details">
+                <div class="detail-item">
+                    <i class="fas fa-clock"></i>
+                    <h4>Hazırlık Süresi</h4>
+                    <p>25 dakika</p>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-user"></i>
+                    <h4>Kaç Kişilik</h4>
+                    <p>4 kişi</p>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-fire"></i>
+                    <h4>Kalori</h4>
+                    <p>300 kcal</p>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-seedling"></i>
+                    <h4>Zorluk</h4>
+                    <p>Kolay</p>
+                </div>
+            </div>
+            <div class="ingredients">
+                <h3>Malzemeler</h3>
+                <ul>
+                    <li>1 su bardağı kırmızı mercimek</li>
+                    <li>1 adet orta boy soğan</li>
+                    <li>1 adet havuç</li>
+                    <li>1 adet patates</li>
+                    <li>1 yemek kaşığı un</li>
+                    <li>1 yemek kaşığı tereyağı</li>
+                    <li>1 yemek kaşığı zeytinyağı</li>
+                    <li>1 tatlı kaşığı tuz</li>
+                    <li>1 çay kaşığı kimyon</li>
+                    <li>1 çay kaşığı karabiber</li>
+                    <li>6 su bardağı su</li>
+                    <li>Limon dilimleri (servis için)</li>
+                </ul>
+            </div>
+            <div class="instructions">
+                <h3>Hazırlanışı</h3>
+                <ol>
+                    <li>Mercimeği yıkayıp süzün.</li>
+                    <li>Soğanı küp küp doğrayın, havucu ve patatesi rendeleyin.</li>
+                    <li>Tereyağı ve zeytinyağını bir tencereye alıp soğanları pembeleşene kadar kavurun.</li>
+                    <li>Unu ekleyip kokusu çıkana kadar 1-2 dakika kavurmaya devam edin.</li>
+                    <li>Rendelenmiş havuç ve patatesi ekleyip birkaç dakika daha kavurun.</li>
+                    <li>Mercimeği ve suyu ilave edin.</li>
+                    <li>Tuz ve baharatları ekleyip kaynatın.</li>
+                    <li>Mercimek ve sebzeler iyice yumuşayıncaya kadar yaklaşık 20 dakika pişirin.</li>
+                    <li>Çorbayı blenderdan geçirip pürüzsüz bir kıvam elde edin.</li>
+                    <li>Üzerine kimyon serperek ve yanında limon dilimleri ile sıcak servis yapın.</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+
+    <!-- Comment Section -->
+    <section class="comments">
+        <div class="container">
+            <h2 class="section-title">Yorumlar</h2>
+            <div class="comment-form">
+                <h3>Yorum ekle...</h3>
+                <form id="commentForm">
+                    <div class="form-group">
+                        <label for="name">İsim</label>
+                        <input type="text" id="name" placeholder="Adınız" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-posta</label>
+                        <input type="email" id="email" placeholder="E-posta adresiniz" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="comment">Yorumunuz</label>
+                        <textarea id="comment" placeholder="Yorumunuzu buraya yazın..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Gönder</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                    <i class="fas fa-leaf"></i>
+                    EnfesYemeklerim
+                </div>
+                    <p>Sağlıklı ve lezzetli yemek tarifleri için doğru adres.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>İletişim</h3>
+                    <p>info@enfesyemeklerim.com</p>
+                    <p>+90 212 345 67 89</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Bizi Takip Edin</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 EnfesYemeklerim. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
